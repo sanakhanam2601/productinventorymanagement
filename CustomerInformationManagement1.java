@@ -1,7 +1,7 @@
 import java.sql.*;
 import java.util.Scanner;
 
-public class CustomerInformationManagement {
+public class CustomerInformationManagement1 {
     public static void main(String[] args) {
 
         String url = "jdbc:mysql://localhost:3306/customerinformationmanagement";
